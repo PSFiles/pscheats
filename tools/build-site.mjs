@@ -47,9 +47,8 @@ const SOURCES = [
   { id: 'artemis', dir: 'PS3-ArtemisDB', ext: '.ncl', platform: 'PS3', label: 'PS3 · ArtemisDB', repo: 'bucanero/ArtemisPS3', base: 'docs/codes' },
   { id: 'goldhen', dir: 'PS4-GoldHEN', ext: '.json', platform: 'PS4', label: 'PS4 · GoldHEN', repo: 'GoldHEN/GoldHEN_Cheat_Repository', base: 'json' },
   { id: 'hen5', dir: 'PS5-HEN', ext: '.json', platform: 'PS5', label: 'PS4/PS5 · HEN Collection', repo: 'TeeKay87/HEN-Cheats-Collection', base: 'cheats/json' },
-  // local source: there is no upstream repository to sync from (maintained by hand)
-  { id: 'vitacheats', dir: 'PSV-vitacheats', ext: '.psv', platform: 'PSV', label: 'PS Vita · VitaCheat', repo: 'PSFiles/pscheats', base: 'PSV-vitacheats', local: true },
-  // hand-written PS3 codes that are not in any upstream collection
+  { id: 'vitacheats', dir: 'PSV-vitacheats', ext: '.psv', platform: 'PSV', label: 'PS Vita · VitaCheat', repo: 'PSFiles/vitacheat', base: 'db' },
+  // local source: hand-written PS3 codes that are not in any upstream collection
   { id: 'custom', dir: 'Custom', ext: '.ncl', platform: 'PS3', label: 'PS3 · Custom', repo: 'PSFiles/pscheats', base: 'Custom', local: true },
 ];
 

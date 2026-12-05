@@ -1,7 +1,7 @@
 # PS Cheats
 
 PS3 / PS4 / PS5 / PS Vita cheat collection — this repository is the root of the site and also
-holds the data synced from the four upstream repositories that publish those cheats.
+holds the data synced from the five upstream repositories that publish those cheats.
 
 Site: <https://psfiles.github.io/pscheats/>
 
@@ -13,11 +13,11 @@ Site: <https://psfiles.github.io/pscheats/>
 | `PS3-ArtemisDB/` | `Title SERIAL.ncl` | [bucanero/ArtemisPS3](https://github.com/bucanero/ArtemisPS3/tree/master/docs/codes) (`docs/codes/`) + `.ncl` generated from `PS3-game-cheats/` |
 | `PS4-GoldHEN/` | `CUSAxxxxx_01.00.json` | [GoldHEN/GoldHEN_Cheat_Repository](https://github.com/GoldHEN/GoldHEN_Cheat_Repository) (`json/`) |
 | `PS5-HEN/` | `CUSAxxxxx_01.00_hash.json` (PS4) / `PPSAxxxxx_01.00.json` (PS5) | [TeeKay87/HEN-Cheats-Collection](https://github.com/TeeKay87/HEN-Cheats-Collection) (`cheats/json/`) |
-| `PSV-vitacheats/` | `PCSAxxxxx.psv` (VitaCheat) | **local** folder — there is no upstream repository to sync from |
+| `PSV-vitacheats/` | `PCSAxxxxx.psv` (VitaCheat) | [PSFiles/vitacheat](https://github.com/PSFiles/vitacheat) (`db/`) |
 | `Custom/` | `Title SERIAL.ncl` (Artemis) | **local** folder — hand-written codes that exist in no upstream collection |
 
-The first four folders mirror the upstream repositories; `PSV-vitacheats/` and `Custom/` are
-maintained by hand (the sync script never writes to them — they are only indexed by the site).
+The first five folders mirror the upstream repositories; `Custom/` is maintained by hand (the
+sync script never writes to it — it is only indexed by the site).
 Each cheat's author is credited in the author field of its own file.
 
 A folder can mix consoles: `PS5-HEN/` carries PS4 (`CUSA`) and PS5 (`PPSA`) cheats, so the title
