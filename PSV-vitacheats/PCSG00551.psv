@@ -8,5 +8,10 @@
 # Original Source: http://www.speedfly.cn/19487.html
 # Note: You might need to download the eboot here (http://www.speedfly.cn/19487.html)
 
+
 _V0 自动演奏//Automatic play
 $A100 81095992 0000BF00
+
+_V0 AUTO PLAY
+$B200 00000000 00000000
+$A100 00095992 0000BF00

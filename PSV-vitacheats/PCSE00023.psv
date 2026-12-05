@@ -12,6 +12,7 @@
 # Original Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/page-7#post-7622609
 # Note: Activate 1 code at a time during loading after the tower. Hold R+Start during loading screen to activate.
 
+
 _V0 Inf - Test Your - Time (Turn Off AFTER Completing)
 $0200 8A713B68 00000237 #https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/page-50#post-8161805
 
@@ -367,3 +368,16 @@ _V0 #1: Activate in tower during loading screen.
 #DETAILS: Turn on one code at a time. Needs to be activated in the tower AFTER during the loading screen. Hold R+Start to Activate during loading screen. Do not activate the codes with the combo in the tower, as some of the characters do not have pictures and will crash the game.
 
 _V0 #2: Select only one code at a time to avoid crashes.
+
+_V0 --Goros Lair [alt]
+$0200 81F8FA3C 444E4742
+$0200 81F8FA40 726F475F
+$0200 81F8FA44 614C736F
+$0200 81F8FA48 00007269
+
+_V0 --Kahns Arena [alt]
+$0200 81F8FA3C 444E4742
+$0200 81F8FA40 68614B5F
+$0200 81F8FA44 6F43736E
+$0200 81F8FA48 6573696C
+$0200 81F8FA4C 00006D75

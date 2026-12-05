@@ -9,6 +9,7 @@
 # Notes: This is for original (unpatched) game
 # Warning: Some users report issues running Vitacheat with this game on FW 3.60 . Please use FW 3.65+
 
+
 _V0 Inf Items
 $4200 88A042A0 000000FF
 $0026 00000008 00000000
@@ -198,4 +199,7 @@ _V0
 $0000 00000000 00000000
 
 _V1 TESTING ONLY
+$0000 00000000 00000000
+
+_V0 [alt]
 $0000 00000000 00000000

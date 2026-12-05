@@ -3,19 +3,29 @@
 # Region: EU
 # Version: 1.00
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
 # Code Author: tomberyx
+# only for VitaCheat z06 and FW 3.65+
 
 # PCSB00907 
+
+
+_V0 inf.Money
+$B200 00000001 00000000
+$0200 0012C3A8 00012FD1
+
+_V0 inf.Rice
+$B200 00000001 00000000
+$0200 0012C3AC 000BDE31
+
+_V0 max.Status
+$B200 00000001 00000000
+$4201 0012EDFC 00001E61
+$0005 00000004 00000000
 
 _V0 -------------------
 $0000 00000000 00000000
 
 _V0 Do NOT use Codes on Loading-Screen
-$0000 00000000 00000000
-
-_V0 -------------------
 $0000 00000000 00000000
 
 _V0 Tomberyx Pitbull-Run [Mod]
@@ -77,16 +87,16 @@ $3202 00000310 0000068C
 $0000 00000000 000000E4
 $0000 00000000 41300000
 
-_V0 max.Status
+_V0 max.Status [alt]
 $B200 00000001 0000BABE
 $4201 0012EDFC 00001E61
 $0005 00000004 00000000
 
-_V0 inf.Money
+_V0 inf.Money [alt]
 $B200 00000001 0000BABE
 $0200 0012C3A8 00012FD1
 
-_V0 inf.Rice
+_V0 inf.Rice [alt]
 $B200 00000001 0000BABE
 $0200 0012C3AC 00012FD1
 
@@ -100,4 +110,3 @@ _V0 HP-Zero [test]
 $B200 00000001 0000BABE
 $3201 00000B28 00000694
 $0000 00000000 00000000
-

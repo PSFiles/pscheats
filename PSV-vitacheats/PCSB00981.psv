@@ -3,13 +3,18 @@
 # Region: EU
 # Version: 1.00
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
+# Vita-Language: German
+# Reset Game: 2+
 # Code Author: tomberyx
 
 # PCSB00981 
 
+
 _V0 Game Speed 2x
+$B200 00000001 00000000
+$0000 00009DC4 00000000
+
+_V0 Game Speed 2x [alt]
 $B200 00000001 0000BABE
 $0000 00009DC4 00000000
 
@@ -85,5 +90,3 @@ $0000 00000000 00000000
 $3102 00009DF0 00023630
 $0000 00000000 00010CB8
 $0000 00000000 00000077
-
-

@@ -9,6 +9,7 @@
 # Original Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/page-137#post-8665492
 # Note: May require DLC installed.
 
+
 _V0 Day Editor [Note 1]
 $0200 81957190 00000749 #<---CHANGE VALUE HERE
 
@@ -83,3 +84,27 @@ _V0 Notes:
 _V0 May require DLC installed
 
 _V0 #1: These are modifier cheat. See Wiki for details.
+
+_V0 --Item Editor [Note 1] [alt]
+$0200 8193E784 0000008C #<---CHANGE VALUE HERE
+
+_V0 --120 Quality [alt]
+$0200 8193E788 42F00000
+
+_V0 --250 Uses [alt]
+$0200 8193E7AC 000000FA
+
+_V0 --Skill 1 Edit [Note 1] [alt]
+$0200 8193E78C 000000FE #<---CHANGE VALUE HERE
+
+_V0 --Skill 2 Edit [Note 1] [alt]
+$0200 8193E790 00000090 #<---CHANGE VALUE HERE
+
+_V0 --Skill 3 Edit [Note 1] [alt]
+$0200 8193E794 000000E0 #<---CHANGE VALUE HERE
+
+_V0 --Skill 4 Edit [Note 1] [alt]
+$0200 8193E798 00000116 #<---CHANGE VALUE HERE
+
+_V0 --Skill 5 Edit [Note 1] [alt]
+$0200 8193E79C 00000090 #<---CHANGE VALUE HERE

@@ -1,13 +1,21 @@
-# Title: Garou Mark of the Wolves
 # ID: PCSE00958
-# Region: US
-# Version: 1.03
+# Title: GAROU: MARK OF THE WOLVES
+# Region: USA
+# Version: 1.02
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
-# Code Author: tomberyx
+# Code Author: gayfriend
+# Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSE00958.psv
+# Original Source: http://www.speedfly.cn/23263.html
 
-# PCSE00958 
+
+_V0 时间99//Time 99
+$B200 00000000 00000000
+$A200 00194540 4091F247
+$A200 00194544 0999F05F
+$A200 00194548 9000F805
+$A200 0019454C 4038F247
+$A100 00194550 00004770
+$A200 000701E0 F9AEF124
 
 _V0 CPU No-HP [push Start]
 $B200 00000001 0000C0FE

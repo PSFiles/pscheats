@@ -1,13 +1,37 @@
-# Title: Virtua Tennis 4
 # ID: PCSE00003
-# Region: US
-# Version: 1.00
+# Title: Virtua Tennis 4: World Tour Edition
+# Region: USA
+# Version: 1.01
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
-# Code Author: tomberyx
+# Code Author: r0ah
+# Wiki: https://github.com/r0ah/vitacheat/wiki/PCSE00003
+# Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSE00003.psv
 
-# PCSE00003 
+
+_V0 World-Tour Euro 9,999,999 (Char Slot 1) [Note 1]
+$3202 8147DA5C 00000388
+$3200 00000000 00000360
+$3300 00000000 0098967F
+
+_V0 World-Tour Stats 99 (Char Slot 1)
+$7002 8147DA5C 00000388
+$7000 00000000 000003AC
+$7702 00000000 00000063
+$0004 00000004 00000000
+
+_V0 World-Tour Rank 999 (Char Slot 1)
+$3102 8147DA5C 00000388
+$3100 00000000 000003DC
+$3300 00000000 000003E7
+
+_V0 World-Tour Condition 100% (Char Slot 1)
+$3002 8147DA5C 00000388
+$3000 00000000 000003E8
+$3300 00000000 000000C8
+
+_V0 Notes:
+
+_V0 #1: Move in map to apply changes
 
 _V0 Power-Shot [use Circle]
 $B200 00000001 0000BABE

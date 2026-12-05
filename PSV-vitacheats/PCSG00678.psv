@@ -8,5 +8,10 @@
 # Original Source: http://www.speedfly.cn/19841.html
 # Note: You might have to download the eboot here for the cheats to work (http://www.speedfly.cn/19841.html)
 
+
 _V0 自动演奏//Automatic play
 $A200 8109509C BF00BF00
+
+_V0 AUTO PLAY
+$B200 00000000 00000000
+$A200 0009509C BF00BF00

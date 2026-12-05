@@ -1,13 +1,21 @@
-# Title: Guacamelee!
+# Title: Guacamelee
 # ID: PCSB00189
 # Region: EU
 # Version: 1.03
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
 # Code Author: tomberyx
+# only for VitaCheat z06 and FW 3.65+
 
 # PCSB00189 
+
+
+_V0 inf.max Money
+$B200 00000001 00000000
+$0200 0001E0E4 00012FD1
+
+_V0 max.Hits
+$B200 00000001 00000000
+$0100 0001F944 00000309
 
 _V0 Hold X to Fly
 $B200 00000001 0000BABE
@@ -37,7 +45,3 @@ _V0 max.Hits [push R]
 $B200 00000001 00000000
 $C201 00000001 00000200
 $0100 0001F944 00000309
-
-_V0 inf.max Money
-$B200 00000001 00000000
-$0200 0001E0E4 00012FD1

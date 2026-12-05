@@ -3,11 +3,22 @@
 # Region: Jap
 # Version: 1.00
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
 # Code Author: tomberyx
 
 # PCSG01035 
+
+
+_V0 Game Speed 2x
+$B200 00000001 00000000
+$0200 0060C8D0 00000000
+$0200 0050C910 00000000
+
+_V0 inf.max Ace Points
+$0200 85472774 04A2CB71
+$0200 85372774 04A2CB71
+
+_V0 inf.max GP
+$0200 832F2FDC 010F4471
 
 _V0 inf.max HP
 $B200 00000001 0000BABE
@@ -67,4 +78,3 @@ _V0 inf.max ACE-Points
 $B200 00000001 0000BABE
 $3201 0002A2A0 00001FE4
 $0000 00000000 04A2CB71
-

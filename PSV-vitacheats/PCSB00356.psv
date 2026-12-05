@@ -1,14 +1,22 @@
-# Title: Injustice Gods Among Us - Ultimate Edition
 # ID: PCSB00356
-# Region: EU
-# Version: 1.01
-# Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
-# Code Author: tomberyx
+# Title: Injustice: Gods Among Us Ultimate Edition
+# Region: EUR
+# Version: 1.00
+# Type: Unknown
+# Code Author: vergil
+# Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSB00356.psv
+# Original Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/page-5#post-7619367
 
 
-# PCSB00356 
+_V1 P1 Inf Super
+$0200 87B582F0 3F800000
+
+_V1 CPU No Super
+$0200 87B58730 00000000
+
+_V1 P1 Inf health
+$0200 8899DBD0 3F800000
+$0200 8899DBD4 3F800000
 
 _V0 inf.HP
 $B200 00000001 00000000
@@ -43,4 +51,3 @@ $0000 00000000 00000000
 _V0 inf.all Cards Archive
 $B200 00000001 00000000
 $0000 001117B8 00000016
-

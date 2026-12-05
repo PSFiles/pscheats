@@ -6,6 +6,7 @@
 # Code Author: r0ah
 # Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSE00518.psv
 
+
 _V0 Infinite Eyn
 $0200 82FFC10C 000F423F #MAX VALUE CAN CAUSE BULK SELL CRASH
 
@@ -82,3 +83,30 @@ $0100 83B951D8 000003E7
 
 _V0 * Zero ENG Cons.
 $0000 83B951ED 00000000
+
+_V0 * Max Accuracy [alt]
+$0100 83B95054 000003E7
+
+_V0 * Max Attack PWR [alt]
+$0200 83B950D0 000F423F
+
+_V0 * Max Accuracy [alt]
+$0100 83B950D4 000003E7
+
+_V0 * Max Crit [alt]
+$0100 83B950D8 000003E7
+
+_V0 * Zero ENG Cons. [alt]
+$0000 83B950ED 00000000
+
+_V0 * Max Attack PWR [alt]
+$0200 83B95150 000F423F
+
+_V0 * Max Accuracy [alt]
+$0100 83B95154 000003E7
+
+_V0 * Max Crit [alt]
+$0100 83B95158 000003E7
+
+_V0 * Zero ENG Cons. [alt]
+$0000 83B9516D 00000000

@@ -1,13 +1,33 @@
-# Title: LEGO Marvel Super Heroes Universe In Peril
 # ID: PCSE00250
-# Region: US
+# Title: LEGO Marvel Super Heroes
+# Region: USA
 # Version: 1.00
-# Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
-# Code Author: tomberyx
+# Type: MaiV233.2zEx
+# Code Author: optantic + eco95
+# Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSE00250.psv
+# Original Source: http://www.speedfly.cn/19437.html
+# Note: LEGO Marvel Super Heroes (US) (Digital) (MaiV233.2zEx) [PCSE00250] by optantic + eco95
+#  - �����������:  PSVITA CHEAT  [QQ�x��s: 647061393]  �@��: �F�j��(Finalcheat), �𪺭�z�j��(FULLCODES)  
+#  - �L�a�P��:  �ڪ��Ѯv (ioritree�j�v & optantic�j�v)
+#  - �L�a�P��:  Baga�j��, cell9�j��, enler�j��, �@�ɦ̶��j��, GAMES24�j��, Rinnegatamante�j��
+#  - �S�O�P��:  �ڪ��B�� (�C��C�j�j & �u�s����j�j & Alex Wang�j�j)
 
-# PCSE00250 
+
+_V0 Coin 999,999,999
+$0200 8127911C 3B9AC9FF
+$0200 8127A440 3B9AC9FF
+$0200 8127AB00 3B9AC9FF
+$0200 8131E280 3B9AC9FF
+
+_V0 P1 Inf HP
+$D002 8126E74B 00000083
+$3201 8126E744 00000158
+$3300 00000000 3C0000C8
+
+_V0 P1 Inf Super
+$D002 8126E74B 00000083
+$0000 81279124 00000001
+$0200 8128232C 00000000
 
 _V0 inf.max HP
 $B200 00000001 0000BABE

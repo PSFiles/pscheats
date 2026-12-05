@@ -9,6 +9,7 @@
 # Original Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/page-29#post-7898175
 # Original Source: https://gbatemp.net/threads/vitacheat-finalcheat-database.485343/page-20#post-7831869
 
+
 _V0 Baldren Max HP
 $0200 8200FE0C 0098967F #ness151
 
@@ -251,3 +252,6 @@ $0200 81FF9B10 00000001
 
 _V0 ... Hide UI
 $A000 810A103C 00000001
+
+_V0 Freeze Timer [alt]
+$0200 81FF9B5A 00010000

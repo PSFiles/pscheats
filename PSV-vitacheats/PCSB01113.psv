@@ -1,13 +1,27 @@
 # Title: League of Evil
 # ID: PCSB01113
 # Region: EU
-# Version: 1.00
+# Version: 1.01
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
+# Vita-Language: German
+# Reset Game: 20+
 # Code Author: tomberyx
 
 # PCSB01113 
+
+
+_V0 Game Speed 2x [Permanent]
+$B200 00000001 00000000
+$0100 000039E4 00000000
+
+_V0 Game Speed 2x [hold R]
+$B200 00000001 00000000
+$C201 00000000 00000200
+$0100 000039E4 00000000
+
+_V0 0 Deads
+$B200 00000001 00000000
+$0000 0000140C 00000000
 
 _V0 Hold X to Fly
 $B200 00000001 0000BABE
@@ -19,12 +33,3 @@ $0000 00000000 C3400000
 _V0 Dead-Counter 00
 $B200 00000001 00000000
 $0000 0000140C 00000000
-
-_V0 Game Speed 2x [Permanent]
-$B200 00000001 00000000
-$0100 000039E4 00000000
-
-_V0 Game Speed 2x [hold R]
-$B200 00000001 00000000
-$C201 00000000 00000200
-$0100 000039E4 00000000

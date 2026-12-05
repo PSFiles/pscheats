@@ -1,13 +1,15 @@
-# Title: Jetpack Joyride Deluxe
 # ID: PCSE00537
-# Region: US
-# Version: 1.02
-# Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
-# Code Author: tomberyx
+# Title: Jetpack Joyride Deluxe
+# Region: USA
+# Version:1.00
+# Type: VPK
+# Code Author: SkyRider13
+# Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSE00537.psv
+# Original Source: https://github.com/r0ah/vitacheat/issues/50
 
-# PCSE00537 
+
+_V0 INFINITE MONEY
+$0200 845B8A38 0003CE9C
 
 _V0 inf.max Coins [Slot-Machine]
 $B200 00000001 0000BABE
@@ -22,10 +24,10 @@ _V0 Start with 1000 coins (If Zero)
 $D201 81A20518 00000000
 $0200 81A20518 000003E8
 
-_V0 Start with 1000 coins (If Zero)
+_V0 Start with 1000 coins (If Zero) [alt]
 $D201 848C6A54 00000000
 $0200 848C6A54 000003E8
 
-_V0 Start with 1000 coins (If Zero)
+_V0 Start with 1000 coins (If Zero) [alt]
 $D201 85983CE8 00000000
 $0200 85983CE8 000003E8

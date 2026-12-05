@@ -6,6 +6,7 @@
 # Code Author: r0ah, Yohoki
 # Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSE01097.psv
 
+
 _V0 **Codes by Roah**
 $0000 00000000 00000000
 
@@ -56,3 +57,7 @@ $0200 82C2E1A0 004C4F4C
 
 _V0 ...F-Bombs #Just makes bombs say you have "F" left
 $0200 82C2E1A0 00000046
+
+_V0 Max Level [alt]
+$4100 82C2D820 00002710
+$0002 00000004 00000000

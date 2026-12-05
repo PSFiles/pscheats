@@ -1,13 +1,26 @@
 # Title: LEGO The Lord of the Rings
-# ID: PCSB00125
+# ID: PCSB00125 
 # Region: EU
-# Version: 1.01
+# Version: 1.00
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
+# Vita-Language: German
+# Reset Game: 5+
 # Code Author: tomberyx
 
 # PCSB00125 
+
+
+_V0 Game Speed 2x
+$3001 8104FB40 00007C84
+$3300 00000000 00000000
+
+_V0 inf.Hearts
+$B200 00000001 00000000
+$0000 0089CB70 00000006
+
+_V0 inf.max Studs
+$B200 00000001 00000000
+$0200 00015970 0076ADF1
 
 _V0 [Frodo] Hold X to Fly
 $B200 00000001 0000BABE
@@ -38,13 +51,9 @@ $0000 00000000 3F10BABE
 $3201 000059F8 000000BC
 $0000 00000000 3F10BABE
 
-_V0 inf.max Studs
+_V0 inf.max Studs [alt]
 $B200 00000001 0000BABE
 $0200 00015970 0076ADF1
-
-_V0 Game Speed 2x
-$3001 8104FB40 00007C84
-$3300 00000000 00000000
 
 _V0 -Note- Deactivate codes in Load-Screen
 $0000 00000000 00000000

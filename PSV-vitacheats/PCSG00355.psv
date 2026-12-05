@@ -7,5 +7,10 @@
 # Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSG00355.psv
 # Original Source: http://www.speedfly.cn/19411.html
 
+
 _V0 自动演奏
 $A100 8107A1CA 0000BF00
+
+_V0 AUTO PLAY
+$B200 00000000 00000000
+$A100 0007A1CA 0000BF00

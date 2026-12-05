@@ -7,6 +7,7 @@
 
 # PCSB00370 
 
+
 _V0 Inf Gold
 $0200 81FF9B54 000BDE31
 
@@ -164,6 +165,5 @@ $A200 810A0A7C 00000003
 _V0 ARNEFON-NPC behaviour XX
 $0200 81FF9B88 00000000 # Talk to this NPC to activate codes
 
-
-
-
+_V0 Freeze Timer [alt]
+$0200 81FF9B5A 00010000

@@ -7,6 +7,7 @@
 
 # PCSB01190 
 
+
 _V0 Walk Speed 3x
 $0200 854CF9E4 43160000
 
@@ -47,3 +48,18 @@ $0200 053BFCF4 0000FACE
 
 _V0 max.Score Micro-Wave
 $0000 855BF398 00000005
+
+_V0 Walk Speed 3x [alt]
+$0200 854CF9E4 43160000
+
+_V0 Untouchable [alt]
+$0000 854CF9B8 00000001
+
+_V0 inf.HP [alt]
+$0000 854CF9C8 0000000A
+
+_V0 inf. Money  [alt]
+$0100 854BFDA0 000000C8
+
+_V0 max.Score Micro-Wave [alt]
+$0000 854BF398 00000005

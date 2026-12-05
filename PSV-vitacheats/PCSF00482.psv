@@ -7,6 +7,7 @@
 # Source: https://github.com/r0ah/vitacheat/blob/master/db/PCSF00482.psv
 # Original Source: https://github.com/r0ah/vitacheat/issues/22
 
+
 _V0 { Ratchet and Clank 1 Codes }
 $0000 00000000 00000000
 
@@ -164,3 +165,32 @@ $0200 81A0FA1C 00000204
 
 _V0 Infinite Ammo Quark's Blaster
 $0200 81A0E9B8 00000014
+
+_V0 Infinite Health [alt]
+$0000 818D8848 00000004
+
+_V0 Infinite Jump [alt]
+$C203 00000001 00004000
+$0200 818D68AC FFFF0000
+$C203 00000001 00000000
+$0200 818D68AC 00000000
+
+_V0 Infinite/Max Bolts [alt]
+$0200 818D6560 3B9AC9FF
+
+_V0 Infinite Health [alt]
+$0000 821C60EC 00000004
+
+_V0 Infinite/Max Health [alt]
+$0000 821C60EC 00000014
+$0200 81FEAEAC 0003087D
+
+_V0 Infinite/Max Bolts [alt]
+$0200 821C6F40 3B9AC9FF
+$0200 81FEAE98 3B9AC9FF
+
+_V0 Infinite Jump [alt]
+$C203 00000001 00004000
+$0200 821C3F6C FFFF0000
+$C203 00000001 00000000
+$0200 821C3F6C 00000000

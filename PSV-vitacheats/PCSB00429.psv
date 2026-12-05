@@ -1,13 +1,20 @@
-# Title: Sorcery Saga The Curse of the Great Curry God
+Title: Sorcery Saga
 # ID: PCSB00429
-# Region: EU
+# Region: PAL
 # Version: 1.00
-# Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
-# Code Author: tomberyx
+# Type: PSN/NoNpDrm
+# Created by tomberyx
 
-# PCSB00429 
+
+# PCSB00429
+
+
+_V0 inf.Money in Bank
+$0200 812726F4 00012FD1
+
+_V0 inf.Hp Girl and Kuu
+$0200 8138C1EC 000000FF
+$0200 813500CC 000000FF 
 
 _V0 inf.max HP Pupuru
 $B200 00000001 0000BABE
@@ -35,4 +42,3 @@ $0000 0024D638 000000FF
 _V0 Unlock all Dungeons
 $B200 00000001 0000BABE
 $0100 0024D2D8 0000FFFF
-

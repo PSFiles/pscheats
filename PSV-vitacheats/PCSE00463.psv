@@ -1,13 +1,30 @@
 # Title: Soldner-X 2 Final Prototype
-# ID: PCSE00463
+# ID: PCSE00463 
 # Region: US
 # Version: 1.00
 # Type: NoNpDrm
-# Note: [noaslr.skprx] Plugin
-# only for VitaCheat z06 and FW 3.65+
+# Vita-Language: German
+# Reset Game: 10+
 # Code Author: tomberyx
 
 # PCSE00463 
+
+
+_V0 inf.Lives
+$B200 00000001 00000000
+$0000 018C1A40 00000004
+
+_V0 inf.Energie
+$B200 00000001 00000000
+$0200 018C1A44 000003FD
+
+_V0 max.Waffenenergie
+$B200 00000001 00000000
+$0200 018C1A94 00000514
+
+_V0 max.Score
+$B200 00000001 00000000
+$0200 018C1A38 2E5BF271
 
 _V0 Untouchable
 $B200 00000001 0000BABE
@@ -38,7 +55,7 @@ _V0 inf.max Shock-Wave [Limit]
 $B200 00000001 0000BABE
 $0000 018C1C12 0000000F
 
-_V0 max.Waffenenergie
+_V0 max.Waffenenergie [alt]
 $B200 00000001 0000BABE
 $0100 018C1A60 00000400
 $0100 018C1A64 00000400
@@ -51,15 +68,15 @@ $0000 018C030C 00000001
 $C202 00000001 00000000
 $0000 018C030C 00000000
 
-_V0 inf.Lives
+_V0 inf.Lives [alt]
 $B200 00000001 0000BABE
 $0000 018C1A40 00000004
 
-_V0 inf.Energie
+_V0 inf.Energie [alt]
 $B200 00000001 0000BABE
 $0200 018C1A44 000003FD
 
-_V0 max.Score
+_V0 max.Score [alt]
 $B200 00000001 0000BABE
 $0200 018C1A38 2E5BF271
 
@@ -104,4 +121,3 @@ _V0 Special-Operation [push Select]
 $B200 00000001 0000BABE
 $C201 00000001 00000001
 $0000 016690EA 00000001
-
