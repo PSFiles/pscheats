@@ -418,7 +418,8 @@
   async function loadPlatformFile(platform) {
     let entry = platformFiles.get(platform);
     if (entry) return entry;
-    const res = await fetch(`data/${platform.toLowerCase()}.jsonl`, { cache: 'force-cache' });
+    // no-cache: revalida pelo ETag; o build muda a cada sync e force-cache prendia o indice antigo
+    const res = await fetch(`data/${platform.toLowerCase()}.jsonl`, { cache: 'no-cache' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const lines = (await res.text()).split('\n');
     const byId = new Map();
@@ -776,7 +777,7 @@
 
     let index;
     try {
-      const res = await fetch('data/index.json', { cache: 'force-cache' });
+      const res = await fetch('data/index.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       index = await res.json();
     } catch (err) {
